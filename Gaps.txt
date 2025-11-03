@@ -1,0 +1,3 @@
+Seminar allocation ordering by student last/first name – the code sorts students alphabetically when filling groups.
+
+Session treated as a non-persistent/generated object.
